@@ -1,0 +1,3 @@
+yt-dlp>=2025.1.15
+# NOTE: yt-dlp cần binary `ffmpeg` để merge audio+video. Cài ffmpeg bằng OS package manager (không phải pip).
+ffmpeg
